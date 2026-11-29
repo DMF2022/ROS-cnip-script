@@ -108,7 +108,6 @@
 /ipv6 firewall address-list add list=CNIP address=2400:ee00::/32
 /ipv6 firewall address-list add list=CNIP address=2400:f6e0::/32
 /ipv6 firewall address-list add list=CNIP address=2400:f720::/32
-/ipv6 firewall address-list add list=CNIP address=2400:fe00::/32
 /ipv6 firewall address-list add list=CNIP address=2401:800::/32
 /ipv6 firewall address-list add list=CNIP address=2401:1160::/32
 /ipv6 firewall address-list add list=CNIP address=2401:1200::/48
@@ -272,7 +271,6 @@
 /ipv6 firewall address-list add list=CNIP address=2403:4280::/47
 /ipv6 firewall address-list add list=CNIP address=2403:4300::/32
 /ipv6 firewall address-list add list=CNIP address=2403:4c80::/48
-/ipv6 firewall address-list add list=CNIP address=2403:4fc0::/32
 /ipv6 firewall address-list add list=CNIP address=2403:5c80::/48
 /ipv6 firewall address-list add list=CNIP address=2403:6740::/48
 /ipv6 firewall address-list add list=CNIP address=2403:6a00::/32
@@ -552,7 +550,6 @@
 /ipv6 firewall address-list add list=CNIP address=2406:840:6c1::/48
 /ipv6 firewall address-list add list=CNIP address=2406:840:710::/48
 /ipv6 firewall address-list add list=CNIP address=2406:840:800::/46
-/ipv6 firewall address-list add list=CNIP address=2406:840:806::/48
 /ipv6 firewall address-list add list=CNIP address=2406:840:841::/48
 /ipv6 firewall address-list add list=CNIP address=2406:840:842::/48
 /ipv6 firewall address-list add list=CNIP address=2406:840:860::/48
@@ -592,6 +589,7 @@
 /ipv6 firewall address-list add list=CNIP address=2406:840:9808::/48
 /ipv6 firewall address-list add list=CNIP address=2406:840:980c::/48
 /ipv6 firewall address-list add list=CNIP address=2406:840:9810::/48
+/ipv6 firewall address-list add list=CNIP address=2406:840:9814::/46
 /ipv6 firewall address-list add list=CNIP address=2406:840:981a::/48
 /ipv6 firewall address-list add list=CNIP address=2406:840:981c::/46
 /ipv6 firewall address-list add list=CNIP address=2406:840:9962::/47
@@ -1424,14 +1422,12 @@
 /ipv6 firewall address-list add list=CNIP address=240d:c000:f1ef::/48
 /ipv6 firewall address-list add list=CNIP address=240e::/20
 /ipv6 firewall address-list add list=CNIP address=2602:f2dc:cb::/48
-/ipv6 firewall address-list add list=CNIP address=2602:f32a:30::/44
+/ipv6 firewall address-list add list=CNIP address=2602:f310:7000::/36
 /ipv6 firewall address-list add list=CNIP address=2602:f486:f0::/48
 /ipv6 firewall address-list add list=CNIP address=2602:f919:a00::/39
 /ipv6 firewall address-list add list=CNIP address=2602:f919:d00::/40
 /ipv6 firewall address-list add list=CNIP address=2602:f919:fee::/48
-/ipv6 firewall address-list add list=CNIP address=2602:f92a:1300::/46
-/ipv6 firewall address-list add list=CNIP address=2602:f92a:1305::/48
-/ipv6 firewall address-list add list=CNIP address=2602:f92a:1306::/48
+/ipv6 firewall address-list add list=CNIP address=2602:f92a:1300::/44
 /ipv6 firewall address-list add list=CNIP address=2602:f92a:1310::/48
 /ipv6 firewall address-list add list=CNIP address=2602:f92a:1312::/48
 /ipv6 firewall address-list add list=CNIP address=2602:f92a:1320::/48
@@ -1564,6 +1560,7 @@
 /ipv6 firewall address-list add list=CNIP address=2a0e:b107:740::/44
 /ipv6 firewall address-list add list=CNIP address=2a0e:b107:da0::/44
 /ipv6 firewall address-list add list=CNIP address=2a0e:b107:14a0::/44
+/ipv6 firewall address-list add list=CNIP address=2a0e:b107:1522::/48
 /ipv6 firewall address-list add list=CNIP address=2a0e:b107:2440::/44
 /ipv6 firewall address-list add list=CNIP address=2a0e:c780::/30
 /ipv6 firewall address-list add list=CNIP address=2a0e:f202::/31
@@ -1577,7 +1574,7 @@
 /ipv6 firewall address-list add list=CNIP address=2a0f:1cc5:130::/44
 /ipv6 firewall address-list add list=CNIP address=2a0f:1cc5:140::/44
 /ipv6 firewall address-list add list=CNIP address=2a0f:1cc5:170::/44
-/ipv6 firewall address-list add list=CNIP address=2a0f:1cc5:300::/40
+/ipv6 firewall address-list add list=CNIP address=2a0f:1cc5:321::/48
 /ipv6 firewall address-list add list=CNIP address=2a0f:1cc5:601::/48
 /ipv6 firewall address-list add list=CNIP address=2a0f:1cc5:603::/48
 /ipv6 firewall address-list add list=CNIP address=2a0f:1cc5:620::/48
@@ -1586,7 +1583,9 @@
 /ipv6 firewall address-list add list=CNIP address=2a0f:1cc5:6a0::/48
 /ipv6 firewall address-list add list=CNIP address=2a0f:1cc5:6c0::/42
 /ipv6 firewall address-list add list=CNIP address=2a0f:1cc5:d00::/48
-/ipv6 firewall address-list add list=CNIP address=2a0f:1cc5:f00::/45
+/ipv6 firewall address-list add list=CNIP address=2a0f:1cc5:f00::/48
+/ipv6 firewall address-list add list=CNIP address=2a0f:1cc5:f02::/47
+/ipv6 firewall address-list add list=CNIP address=2a0f:1cc5:f04::/46
 /ipv6 firewall address-list add list=CNIP address=2a0f:1cc5:f08::/47
 /ipv6 firewall address-list add list=CNIP address=2a0f:1cc5:f10::/48
 /ipv6 firewall address-list add list=CNIP address=2a0f:1cc5:f12::/47
@@ -1621,7 +1620,7 @@
 /ipv6 firewall address-list add list=CNIP address=2a0f:1cc6:b112::/48
 /ipv6 firewall address-list add list=CNIP address=2a0f:1cc6:b130::/48
 /ipv6 firewall address-list add list=CNIP address=2a0f:1cc6:b210::/47
-/ipv6 firewall address-list add list=CNIP address=2a0f:1cc6:b240::/43
+/ipv6 firewall address-list add list=CNIP address=2a0f:1cc6:b250::/44
 /ipv6 firewall address-list add list=CNIP address=2a0f:1cc6:b271::/48
 /ipv6 firewall address-list add list=CNIP address=2a0f:1e02::/31
 /ipv6 firewall address-list add list=CNIP address=2a0f:1e04::/31
@@ -1664,6 +1663,7 @@
 /ipv6 firewall address-list add list=CNIP address=2a10:fa86:c000::/34
 /ipv6 firewall address-list add list=CNIP address=2a12:3fc6::/46
 /ipv6 firewall address-list add list=CNIP address=2a12:3fc6:4::/48
+/ipv6 firewall address-list add list=CNIP address=2a12:cb41:c00::/40
 /ipv6 firewall address-list add list=CNIP address=2a12:cb41:1200::/44
 /ipv6 firewall address-list add list=CNIP address=2a12:cb41:13f0::/44
 /ipv6 firewall address-list add list=CNIP address=2a12:cb46:6000::/38
@@ -1694,7 +1694,7 @@
 /ipv6 firewall address-list add list=CNIP address=2a14:7580:d41::/48
 /ipv6 firewall address-list add list=CNIP address=2a14:7580:d42::/47
 /ipv6 firewall address-list add list=CNIP address=2a14:7580:e100::/42
-/ipv6 firewall address-list add list=CNIP address=2a14:7580:e140::/44
+/ipv6 firewall address-list add list=CNIP address=2a14:7580:e140::/43
 /ipv6 firewall address-list add list=CNIP address=2a14:7580:ff64::/48
 /ipv6 firewall address-list add list=CNIP address=2a14:7580:ffee::/48
 /ipv6 firewall address-list add list=CNIP address=2a14:7580:fff3::/48
