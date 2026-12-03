@@ -170,6 +170,9 @@
 /ip firewall address-list add list=CMCC address=117.48.0.0/18
 /ip firewall address-list add list=CMCC address=117.48.64.0/19
 /ip firewall address-list add list=CMCC address=117.48.144.0/20
+/ip firewall address-list add list=CMCC address=117.48.193.0/24
+/ip firewall address-list add list=CMCC address=117.48.194.0/24
+/ip firewall address-list add list=CMCC address=117.48.219.0/24
 /ip firewall address-list add list=CMCC address=117.48.232.0/22
 /ip firewall address-list add list=CMCC address=117.50.0.0/17
 /ip firewall address-list add list=CMCC address=117.128.0.0/10
@@ -184,6 +187,7 @@
 /ip firewall address-list add list=CMCC address=119.44.205.0/24
 /ip firewall address-list add list=CMCC address=120.132.0.0/19
 /ip firewall address-list add list=CMCC address=120.132.96.0/20
+/ip firewall address-list add list=CMCC address=120.132.116.0/24
 /ip firewall address-list add list=CMCC address=120.132.120.0/21
 /ip firewall address-list add list=CMCC address=120.132.128.0/19
 /ip firewall address-list add list=CMCC address=120.132.176.0/20
@@ -214,9 +218,11 @@
 /ip firewall address-list add list=CMCC address=123.88.0.0/15
 /ip firewall address-list add list=CMCC address=123.90.0.0/16
 /ip firewall address-list add list=CMCC address=123.99.192.0/20
+/ip firewall address-list add list=CMCC address=123.103.14.0/24
 /ip firewall address-list add list=CMCC address=124.201.0.0/17
 /ip firewall address-list add list=CMCC address=124.243.192.0/18
 /ip firewall address-list add list=CMCC address=124.250.16.0/20
+/ip firewall address-list add list=CMCC address=124.250.61.0/24
 /ip firewall address-list add list=CMCC address=124.250.120.0/23
 /ip firewall address-list add list=CMCC address=124.250.128.0/17
 /ip firewall address-list add list=CMCC address=124.251.0.0/19
@@ -242,9 +248,7 @@
 /ip firewall address-list add list=CMCC address=160.202.212.0/22
 /ip firewall address-list add list=CMCC address=167.189.0.0/16
 /ip firewall address-list add list=CMCC address=180.188.16.0/21
-/ip firewall address-list add list=CMCC address=182.50.112.0/21
-/ip firewall address-list add list=CMCC address=182.50.120.0/22
-/ip firewall address-list add list=CMCC address=182.50.124.0/23
+/ip firewall address-list add list=CMCC address=182.50.112.0/20
 /ip firewall address-list add list=CMCC address=182.157.0.0/16
 /ip firewall address-list add list=CMCC address=182.175.244.0/22
 /ip firewall address-list add list=CMCC address=183.84.4.0/22
@@ -280,6 +284,7 @@
 /ip firewall address-list add list=CMCC address=218.98.96.0/23
 /ip firewall address-list add list=CMCC address=218.98.98.0/24
 /ip firewall address-list add list=CMCC address=218.98.100.0/24
+/ip firewall address-list add list=CMCC address=218.98.111.0/24
 /ip firewall address-list add list=CMCC address=218.98.112.0/23
 /ip firewall address-list add list=CMCC address=218.200.0.0/13
 /ip firewall address-list add list=CMCC address=218.245.0.0/21
@@ -321,6 +326,4 @@
 /ip firewall address-list add list=CMCC address=223.161.200.0/21
 /ip firewall address-list add list=CMCC address=223.161.208.0/20
 /ip firewall address-list add list=CMCC address=223.161.224.0/19
-/ip firewall address-list add list=CMCC address=223.223.192.0/21
-/ip firewall address-list add list=CMCC address=223.223.200.0/22
-/ip firewall address-list add list=CMCC address=223.223.204.0/23
+/ip firewall address-list add list=CMCC address=223.223.192.0/20
