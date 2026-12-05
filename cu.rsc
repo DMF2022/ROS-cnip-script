@@ -96,7 +96,7 @@
 /ip firewall address-list add list=CU address=43.247.248.0/22
 /ip firewall address-list add list=CU address=43.248.48.0/22
 /ip firewall address-list add list=CU address=43.248.108.0/22
-/ip firewall address-list add list=CU address=43.248.232.0/23
+/ip firewall address-list add list=CU address=43.248.232.0/22
 /ip firewall address-list add list=CU address=43.248.244.0/22
 /ip firewall address-list add list=CU address=43.249.136.0/22
 /ip firewall address-list add list=CU address=43.249.236.0/22
