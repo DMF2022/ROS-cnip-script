@@ -1298,6 +1298,7 @@
 /ip firewall address-list add list=CNIP address=103.139.212.0/23
 /ip firewall address-list add list=CNIP address=103.140.14.0/23
 /ip firewall address-list add list=CNIP address=103.141.10.0/23
+/ip firewall address-list add list=CNIP address=103.142.82.0/24
 /ip firewall address-list add list=CNIP address=103.142.96.0/23
 /ip firewall address-list add list=CNIP address=103.142.102.0/23
 /ip firewall address-list add list=CNIP address=103.142.234.0/23
@@ -1485,6 +1486,7 @@
 /ip firewall address-list add list=CNIP address=103.233.4.0/22
 /ip firewall address-list add list=CNIP address=103.233.52.0/22
 /ip firewall address-list add list=CNIP address=103.233.128.0/22
+/ip firewall address-list add list=CNIP address=103.233.136.0/24
 /ip firewall address-list add list=CNIP address=103.233.138.0/24
 /ip firewall address-list add list=CNIP address=103.233.162.0/23
 /ip firewall address-list add list=CNIP address=103.233.228.0/22
@@ -1571,7 +1573,7 @@
 /ip firewall address-list add list=CNIP address=103.251.96.0/22
 /ip firewall address-list add list=CNIP address=103.251.124.0/22
 /ip firewall address-list add list=CNIP address=103.251.160.0/22
-/ip firewall address-list add list=CNIP address=103.251.204.0/24
+/ip firewall address-list add list=CNIP address=103.251.204.0/23
 /ip firewall address-list add list=CNIP address=103.251.207.0/24
 /ip firewall address-list add list=CNIP address=103.251.240.0/22
 /ip firewall address-list add list=CNIP address=103.252.36.0/22
@@ -2573,6 +2575,7 @@
 /ip firewall address-list add list=CNIP address=123.8.0.0/13
 /ip firewall address-list add list=CNIP address=123.49.192.0/22
 /ip firewall address-list add list=CNIP address=123.49.231.0/24
+/ip firewall address-list add list=CNIP address=123.49.232.0/24
 /ip firewall address-list add list=CNIP address=123.49.240.0/24
 /ip firewall address-list add list=CNIP address=123.49.242.0/23
 /ip firewall address-list add list=CNIP address=123.49.245.0/24
@@ -2749,6 +2752,7 @@
 /ip firewall address-list add list=CNIP address=132.237.134.0/24
 /ip firewall address-list add list=CNIP address=134.175.0.0/16
 /ip firewall address-list add list=CNIP address=138.252.72.0/23
+/ip firewall address-list add list=CNIP address=138.252.118.0/24
 /ip firewall address-list add list=CNIP address=139.5.60.0/22
 /ip firewall address-list add list=CNIP address=139.9.0.0/17
 /ip firewall address-list add list=CNIP address=139.9.128.0/18
@@ -3088,6 +3092,7 @@
 /ip firewall address-list add list=CNIP address=163.181.244.0/22
 /ip firewall address-list add list=CNIP address=163.181.248.0/21
 /ip firewall address-list add list=CNIP address=163.204.0.0/16
+/ip firewall address-list add list=CNIP address=163.223.72.0/23
 /ip firewall address-list add list=CNIP address=163.223.178.0/23
 /ip firewall address-list add list=CNIP address=163.227.40.0/23
 /ip firewall address-list add list=CNIP address=163.228.0.0/16
@@ -3757,9 +3762,7 @@
 /ip firewall address-list add list=CNIP address=210.72.192.0/19
 /ip firewall address-list add list=CNIP address=210.72.224.0/20
 /ip firewall address-list add list=CNIP address=210.72.240.0/21
-/ip firewall address-list add list=CNIP address=210.73.0.0/18
-/ip firewall address-list add list=CNIP address=210.73.64.0/19
-/ip firewall address-list add list=CNIP address=210.73.112.0/20
+/ip firewall address-list add list=CNIP address=210.73.0.0/17
 /ip firewall address-list add list=CNIP address=210.73.128.0/18
 /ip firewall address-list add list=CNIP address=210.73.192.0/22
 /ip firewall address-list add list=CNIP address=210.73.204.0/24
@@ -4087,13 +4090,7 @@
 /ip firewall address-list add list=CNIP address=219.159.0.0/16
 /ip firewall address-list add list=CNIP address=219.216.0.0/13
 /ip firewall address-list add list=CNIP address=219.224.0.0/13
-/ip firewall address-list add list=CNIP address=219.232.0.0/18
-/ip firewall address-list add list=CNIP address=219.232.64.0/20
-/ip firewall address-list add list=CNIP address=219.232.80.0/22
-/ip firewall address-list add list=CNIP address=219.232.85.0/24
-/ip firewall address-list add list=CNIP address=219.232.86.0/23
-/ip firewall address-list add list=CNIP address=219.232.88.0/21
-/ip firewall address-list add list=CNIP address=219.232.96.0/19
+/ip firewall address-list add list=CNIP address=219.232.0.0/17
 /ip firewall address-list add list=CNIP address=219.232.144.0/24
 /ip firewall address-list add list=CNIP address=219.232.160.0/19
 /ip firewall address-list add list=CNIP address=219.232.192.0/19
