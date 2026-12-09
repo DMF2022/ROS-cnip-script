@@ -707,6 +707,7 @@
 /ip firewall address-list add list=CT address=113.31.96.0/19
 /ip firewall address-list add list=CT address=113.31.144.0/20
 /ip firewall address-list add list=CT address=113.31.160.0/19
+/ip firewall address-list add list=CT address=113.31.192.0/20
 /ip firewall address-list add list=CT address=113.48.127.0/24
 /ip firewall address-list add list=CT address=113.59.224.0/22
 /ip firewall address-list add list=CT address=113.62.0.0/15
