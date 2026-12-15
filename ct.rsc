@@ -1275,9 +1275,6 @@
 /ip firewall address-list add list=CT address=180.184.176.0/21
 /ip firewall address-list add list=CT address=180.184.184.0/22
 /ip firewall address-list add list=CT address=180.184.224.0/19
-/ip firewall address-list add list=CT address=180.186.38.0/23
-/ip firewall address-list add list=CT address=180.186.40.0/22
-/ip firewall address-list add list=CT address=180.186.44.0/24
 /ip firewall address-list add list=CT address=180.188.16.0/20
 /ip firewall address-list add list=CT address=180.188.32.0/20
 /ip firewall address-list add list=CT address=180.210.213.0/24
@@ -1367,6 +1364,7 @@
 /ip firewall address-list add list=CT address=202.103.0.0/16
 /ip firewall address-list add list=CT address=202.104.0.0/15
 /ip firewall address-list add list=CT address=202.107.128.0/17
+/ip firewall address-list add list=CT address=202.108.130.0/24
 /ip firewall address-list add list=CT address=202.109.0.0/16
 /ip firewall address-list add list=CT address=202.110.128.0/18
 /ip firewall address-list add list=CT address=202.111.0.0/17
@@ -1425,10 +1423,13 @@
 /ip firewall address-list add list=CT address=203.33.156.0/24
 /ip firewall address-list add list=CT address=203.33.158.0/23
 /ip firewall address-list add list=CT address=203.33.174.0/24
+/ip firewall address-list add list=CT address=203.33.185.0/24
+/ip firewall address-list add list=CT address=203.33.200.0/24
 /ip firewall address-list add list=CT address=203.33.202.0/23
 /ip firewall address-list add list=CT address=203.33.206.0/23
 /ip firewall address-list add list=CT address=203.33.214.0/23
 /ip firewall address-list add list=CT address=203.33.224.0/23
+/ip firewall address-list add list=CT address=203.33.226.0/24
 /ip firewall address-list add list=CT address=203.34.21.0/24
 /ip firewall address-list add list=CT address=203.34.27.0/24
 /ip firewall address-list add list=CT address=203.34.39.0/24
@@ -1548,6 +1549,7 @@
 /ip firewall address-list add list=CT address=203.110.160.0/19
 /ip firewall address-list add list=CT address=203.110.208.0/20
 /ip firewall address-list add list=CT address=203.110.232.0/23
+/ip firewall address-list add list=CT address=203.110.234.0/24
 /ip firewall address-list add list=CT address=203.119.114.0/23
 /ip firewall address-list add list=CT address=203.129.12.0/22
 /ip firewall address-list add list=CT address=203.130.40.0/21
