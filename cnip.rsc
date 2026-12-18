@@ -687,7 +687,6 @@
 /ip firewall address-list add list=CNIP address=59.111.21.0/24
 /ip firewall address-list add list=CNIP address=59.111.22.0/24
 /ip firewall address-list add list=CNIP address=59.111.24.0/22
-/ip firewall address-list add list=CNIP address=59.111.32.0/24
 /ip firewall address-list add list=CNIP address=59.111.35.0/24
 /ip firewall address-list add list=CNIP address=59.111.40.0/21
 /ip firewall address-list add list=CNIP address=59.111.64.0/19
@@ -1368,7 +1367,6 @@
 /ip firewall address-list add list=CNIP address=103.197.0.0/22
 /ip firewall address-list add list=CNIP address=103.197.180.0/22
 /ip firewall address-list add list=CNIP address=103.197.228.0/22
-/ip firewall address-list add list=CNIP address=103.198.60.0/22
 /ip firewall address-list add list=CNIP address=103.198.124.0/22
 /ip firewall address-list add list=CNIP address=103.200.136.0/21
 /ip firewall address-list add list=CNIP address=103.200.144.0/21
@@ -3853,16 +3851,7 @@
 /ip firewall address-list add list=CNIP address=211.102.248.0/24
 /ip firewall address-list add list=CNIP address=211.103.0.0/16
 /ip firewall address-list add list=CNIP address=211.136.0.0/13
-/ip firewall address-list add list=CNIP address=211.144.9.0/24
-/ip firewall address-list add list=CNIP address=211.144.10.0/24
-/ip firewall address-list add list=CNIP address=211.144.12.0/22
-/ip firewall address-list add list=CNIP address=211.144.16.0/22
-/ip firewall address-list add list=CNIP address=211.144.20.0/24
-/ip firewall address-list add list=CNIP address=211.144.22.0/24
-/ip firewall address-list add list=CNIP address=211.144.24.0/24
-/ip firewall address-list add list=CNIP address=211.144.27.0/24
-/ip firewall address-list add list=CNIP address=211.144.28.0/23
-/ip firewall address-list add list=CNIP address=211.144.32.0/19
+/ip firewall address-list add list=CNIP address=211.144.0.0/18
 /ip firewall address-list add list=CNIP address=211.144.64.0/19
 /ip firewall address-list add list=CNIP address=211.144.96.0/23
 /ip firewall address-list add list=CNIP address=211.144.100.0/22
