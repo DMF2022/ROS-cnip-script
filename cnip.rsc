@@ -275,6 +275,7 @@
 /ip firewall address-list add list=CNIP address=43.109.224.0/22
 /ip firewall address-list add list=CNIP address=43.109.228.0/23
 /ip firewall address-list add list=CNIP address=43.109.232.0/21
+/ip firewall address-list add list=CNIP address=43.109.240.0/24
 /ip firewall address-list add list=CNIP address=43.109.244.0/22
 /ip firewall address-list add list=CNIP address=43.116.128.0/20
 /ip firewall address-list add list=CNIP address=43.136.0.0/13
