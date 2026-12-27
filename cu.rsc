@@ -328,7 +328,6 @@
 /ip firewall address-list add list=CU address=103.45.171.0/24
 /ip firewall address-list add list=CU address=103.46.168.0/22
 /ip firewall address-list add list=CU address=103.47.48.0/22
-/ip firewall address-list add list=CU address=103.53.208.0/24
 /ip firewall address-list add list=CU address=103.53.211.0/24
 /ip firewall address-list add list=CU address=103.56.60.0/22
 /ip firewall address-list add list=CU address=103.59.124.0/22
@@ -525,6 +524,7 @@
 /ip firewall address-list add list=CU address=113.31.96.0/19
 /ip firewall address-list add list=CU address=113.31.144.0/20
 /ip firewall address-list add list=CU address=113.31.160.0/19
+/ip firewall address-list add list=CU address=113.31.192.0/20
 /ip firewall address-list add list=CU address=113.49.0.0/20
 /ip firewall address-list add list=CU address=113.56.0.0/15
 /ip firewall address-list add list=CU address=113.58.0.0/16
@@ -871,7 +871,6 @@
 /ip firewall address-list add list=CU address=139.159.164.0/22
 /ip firewall address-list add list=CU address=139.159.168.0/22
 /ip firewall address-list add list=CU address=139.170.0.0/16
-/ip firewall address-list add list=CU address=139.198.255.0/24
 /ip firewall address-list add list=CU address=139.208.0.0/13
 /ip firewall address-list add list=CU address=139.220.192.0/22
 /ip firewall address-list add list=CU address=139.220.240.0/22
