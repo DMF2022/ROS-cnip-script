@@ -435,7 +435,6 @@
 /ip firewall address-list add list=CU address=103.231.16.0/24
 /ip firewall address-list add list=CU address=103.233.128.0/22
 /ip firewall address-list add list=CU address=103.233.162.0/23
-/ip firewall address-list add list=CU address=103.234.20.0/22
 /ip firewall address-list add list=CU address=103.234.56.0/22
 /ip firewall address-list add list=CU address=103.234.128.0/23
 /ip firewall address-list add list=CU address=103.234.131.0/24
