@@ -22,8 +22,7 @@
 /ip firewall address-list add list=CMCC address=43.240.72.0/22
 /ip firewall address-list add list=CMCC address=43.240.156.0/22
 /ip firewall address-list add list=CMCC address=43.241.16.0/22
-/ip firewall address-list add list=CMCC address=43.241.48.0/23
-/ip firewall address-list add list=CMCC address=43.241.50.0/24
+/ip firewall address-list add list=CMCC address=43.241.48.0/22
 /ip firewall address-list add list=CMCC address=43.241.168.0/21
 /ip firewall address-list add list=CMCC address=43.241.176.0/22
 /ip firewall address-list add list=CMCC address=43.243.12.0/22
